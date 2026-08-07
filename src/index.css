@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-ivory: #FAF8F5;
+    --color-charcoal: #1C1C1C;
+    --color-muted-gold: #B99247;
+    --color-gold-light: #D4B06A;
+    --color-warm-beige: #F3EFE6;
+    --color-beige-dark: #E6DFD3;
+    --color-border-subtle: rgba(28, 28, 28, 0.08);
+  }
+
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: var(--color-ivory);
+    color: var(--color-charcoal);
+    overflow-x: hidden;
+    letter-spacing: -0.01em;
+  }
+
+  h1, h2, h3, h4, .font-serif {
+    font-family: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+  }
+}
+
+/* Custom Editorial Luxury Classes */
+.font-serif-luxury {
+  font-family: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+}
+
+.text-gold-accent {
+  color: #B99247;
+}
+
+.bg-gold-accent {
+  background-color: #B99247;
+}
+
+/* Luxury Soft Shadows */
+.shadow-luxury-card {
+  box-shadow: 0 10px 40px -10px rgba(28, 28, 28, 0.06), 0 1px 3px rgba(28, 28, 28, 0.03);
+}
+
+.shadow-luxury-qr {
+  box-shadow: 0 20px 50px -15px rgba(28, 28, 28, 0.1), 0 2px 10px rgba(185, 146, 71, 0.08);
+}
+
+/* Subtle Gold Ring Focus */
+*:focus-visible {
+  outline: 2px solid #B99247;
+  outline-offset: 3px;
+}
+
+/* Smooth custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FAF8F5;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D8D2C6;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B99247;
+}
