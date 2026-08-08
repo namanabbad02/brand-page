@@ -9,7 +9,8 @@ export interface BrandConfig {
   id: 'embellish' | 'shreeSilver';
   slug: string;
   name: string;
-  subName?: string;
+  subName: string;
+  category: string;
   tagline: string;
   description: string;
   statement: string;
@@ -31,6 +32,7 @@ export interface BrandConfig {
   qrShadowClass: string;
   theme: 'warm' | 'silver';
   ctaText: string;
+  features: string[];
 }
 
 export type BrandKey = 'embellish' | 'shreeSilver';
@@ -40,10 +42,11 @@ export const BRANDS: Record<BrandKey, BrandConfig> = {
     id: 'embellish',
     slug: 'embellish',
     name: 'EMBELLISH JEWELL',
-    subName: 'Handcrafted Fine Jewellery',
-    tagline: 'Jewellery that celebrates individuality.',
-    description: 'Discover handcrafted jewellery, natural stones and timeless pieces designed to become part of your story.',
-    statement: 'Handcrafted fine jewellery, bespoke gemstone art & timeless heirloom pieces.',
+    subName: 'Handcrafted Lifestyle Jewellery',
+    category: 'LIFESTYLE JEWELLERY',
+    tagline: 'Jewellery for every expression.',
+    description: 'Discover natural stone bracelets, anti-tarnish jewellery, earrings, phone charms and everyday pieces designed to bring a little more personality to your style.',
+    statement: 'Natural stone bracelets, anti-tarnish pieces & everyday accessories created for individual styling.',
     monogram: 'E',
     logo: '/embellish_jewell.jpg',
     whatsapp: 'https://wa.me/918618486616',
@@ -61,7 +64,8 @@ export const BRANDS: Record<BrandKey, BrandConfig> = {
     shadowClass: 'shadow-luxury-card',
     qrShadowClass: 'shadow-luxury-qr',
     theme: 'warm',
-    ctaText: 'Discover Embellish'
+    ctaText: 'Discover Embellish →',
+    features: ['Natural Stones', 'Anti-Tarnish', 'Everyday Pieces', 'Phone Charms']
   },
 
   shreeSilver: {
@@ -69,16 +73,17 @@ export const BRANDS: Record<BrandKey, BrandConfig> = {
     slug: 'shree-silver',
     name: 'SHREE SILVER',
     subName: '925 Sterling Silver',
-    tagline: 'Timeless silver. Modern expression.',
-    description: 'Discover a refined collection of silver jewellery created for everyday elegance and effortless style.',
-    statement: '925 Sterling silver collections, contemporary minimalism & architectural lines.',
+    category: '925 SILVER JEWELLERY',
+    tagline: 'Pure silver. Timelessly yours.',
+    description: 'Explore genuine 925 silver jewellery, from elegant rings and earrings to necklaces, pendants and gemstone-set pieces crafted for lasting elegance.',
+    statement: 'Pure 925 sterling silver, precious gemstone settings & timeless architectural elegance.',
     monogram: 'S',
     logo: '/shree_silver.jpg',
     whatsapp: 'https://wa.me/917899926321',
     instagram: 'https://www.instagram.com/shree__silver/',
     website: 'https://shree-silver.com/',
-    phoneDisplay: '+91 86184 86616',
-    instagramHandle: '@shreesilver.official',
+    phoneDisplay: '+91 78999 26321',
+    instagramHandle: '@shree__silver',
     accentColor: '#475569',
     bgColor: '#F8FAFC',
     textColor: '#0F172A',
@@ -89,6 +94,7 @@ export const BRANDS: Record<BrandKey, BrandConfig> = {
     shadowClass: 'shadow-silver-card',
     qrShadowClass: 'shadow-silver-qr',
     theme: 'silver',
-    ctaText: 'Discover Shree Silver'
+    ctaText: 'Discover Shree Silver →',
+    features: ['925 Silver', 'Gemstones', 'Fine Jewellery', 'Rings & Necklaces']
   }
 };
