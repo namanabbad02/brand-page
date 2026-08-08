@@ -100,13 +100,18 @@ export function App() {
                           ? 'bg-[#F3EFE6] text-[#B99247] border-[#B99247]/20'
                           : 'bg-[#E2E8F0] text-[#475569] border-[#94A3B8]/30 font-shree-body'
                       }`}>
-                        {currentBrand.subName}
+                        {currentBrand.category}
                       </span>
                       <img
                         src={currentBrand.logo}
                         alt={currentBrand.name}
                         className="h-12 sm:h-16 w-auto object-contain max-w-[240px] select-none my-1"
                       />
+                      <h2 className={`text-xl sm:text-2xl font-serif font-normal ${
+                        currentBrand.id === 'embellish' ? 'text-[#1C1C1C]' : 'font-shree-heading text-[#0F172A]'
+                      }`}>
+                        &ldquo;{currentBrand.tagline}&rdquo;
+                      </h2>
                       <p className={`text-xs sm:text-sm max-w-md mx-auto font-light leading-relaxed ${
                         currentBrand.id === 'embellish' ? 'text-[#1C1C1C]/75' : 'text-[#0F172A]/75 font-shree-body'
                       }`}>
