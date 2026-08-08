@@ -2,26 +2,44 @@
 
 @layer base {
   :root {
-    --color-ivory: #FAF8F5;
-    --color-charcoal: #1C1C1C;
-    --color-muted-gold: #B99247;
-    --color-gold-light: #D4B06A;
-    --color-warm-beige: #F3EFE6;
-    --color-beige-dark: #E6DFD3;
-    --color-border-subtle: rgba(28, 28, 28, 0.08);
+    /* Embellish Jewell Palette */
+    --embellish-bg: #FAF8F5;
+    --embellish-text: #1C1C1C;
+    --embellish-gold: #B99247;
+    --embellish-gold-light: #D4B06A;
+    --embellish-beige: #F3EFE6;
+    --embellish-card: #FFFFFF;
+    
+    /* Shree Silver Palette */
+    --shree-bg: #F8FAFC;
+    --shree-text: #0F172A;
+    --shree-silver: #64748B;
+    --shree-silver-light: #94A3B8;
+    --shree-slate: #E2E8F0;
+    --shree-card: #FFFFFF;
   }
 
   body {
     font-family: 'Inter', system-ui, -apple-system, sans-serif;
-    background-color: var(--color-ivory);
-    color: var(--color-charcoal);
     overflow-x: hidden;
     letter-spacing: -0.01em;
   }
+}
 
-  h1, h2, h3, h4, .font-serif {
-    font-family: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
-  }
+/* Embellish Typography */
+.font-embellish-heading {
+  font-family: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+}
+.font-embellish-body {
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+/* Shree Silver Typography */
+.font-shree-heading {
+  font-family: 'Syne', 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+.font-shree-body {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
 }
 
 /* Custom Editorial Luxury Classes */
@@ -37,16 +55,35 @@
   background-color: #B99247;
 }
 
+/* Brand Theme Container Utility Classes */
+.theme-embellish {
+  background-color: #FAF8F5;
+  color: #1C1C1C;
+}
+
+.theme-shree-silver {
+  background-color: #F8FAFC;
+  color: #0F172A;
+}
+
 /* Luxury Soft Shadows */
 .shadow-luxury-card {
-  box-shadow: 0 10px 40px -10px rgba(28, 28, 28, 0.06), 0 1px 3px rgba(28, 28, 28, 0.03);
+  box-shadow: 0 16px 50px -12px rgba(28, 28, 28, 0.08), 0 2px 6px rgba(28, 28, 28, 0.03);
+}
+
+.shadow-silver-card {
+  box-shadow: 0 16px 50px -12px rgba(15, 23, 42, 0.09), 0 2px 6px rgba(100, 116, 139, 0.06);
 }
 
 .shadow-luxury-qr {
-  box-shadow: 0 20px 50px -15px rgba(28, 28, 28, 0.1), 0 2px 10px rgba(185, 146, 71, 0.08);
+  box-shadow: 0 20px 50px -15px rgba(28, 28, 28, 0.12), 0 2px 10px rgba(185, 146, 71, 0.08);
 }
 
-/* Subtle Gold Ring Focus */
+.shadow-silver-qr {
+  box-shadow: 0 20px 50px -15px rgba(15, 23, 42, 0.12), 0 2px 10px rgba(100, 116, 139, 0.12);
+}
+
+/* Subtle Focus Rings */
 *:focus-visible {
   outline: 2px solid #B99247;
   outline-offset: 3px;
@@ -69,3 +106,4 @@
 ::-webkit-scrollbar-thumb:hover {
   background: #B99247;
 }
+
